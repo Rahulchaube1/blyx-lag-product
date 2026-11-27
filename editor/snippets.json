@@ -1,0 +1,12 @@
+{
+  "lag_product": {
+    "prefix": "lag_product",
+    "body": "lag_product(${1:samples}, ${2:lag})",
+    "description": "Lag Product \u00b7 Compute the unnormalized autocorrelation sum at a nonnegative integer lag. A missing overlap contributes zero."
+  },
+  "Import lag_product": {
+    "prefix": "use_lag_product",
+    "body": "use vendor::lag_product::lag_product;",
+    "description": "Import the installed Lag Product module"
+  }
+}
