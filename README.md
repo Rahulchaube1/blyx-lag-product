@@ -6,6 +6,9 @@ Compute the unnormalized autocorrelation sum at a nonnegative integer lag. A mis
 
 Audio and image processing · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-lag-product](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-lag-product.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-lag-product)
+
 ## Function
 
 ```blyx
